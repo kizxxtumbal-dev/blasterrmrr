@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:32:41.263Z",
+  "updatedAt": "2026-12-02T09:08:45.172Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -430,6 +430,10 @@
     {
       "nombor": "0176884630",
       "panel": "rauf"
+    },
+    {
+      "nombor": "60167318578",
+      "panel": "bot minzz"
     }
   ],
   "blacklistNombor": [
