@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:14:01.931Z",
+  "updatedAt": "2026-12-07T10:15:21.607Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -482,6 +482,10 @@
     {
       "nombor": "6283831328603",
       "panel": "unknown"
+    },
+    {
+      "nombor": "60178002731",
+      "panel": "azim store"
     }
   ],
   "blacklistNombor": [
