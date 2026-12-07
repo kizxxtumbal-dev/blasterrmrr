@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:33:27.853Z",
+  "updatedAt": "2026-12-07T01:02:32.919Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -454,6 +454,10 @@
     {
       "nombor": "60173530938",
       "panel": "ruy"
+    },
+    {
+      "nombor": "60138514261",
+      "panel": "buyer"
     }
   ],
   "blacklistNombor": [
