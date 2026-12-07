@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:02:32.919Z",
+  "updatedAt": "2026-12-07T03:50:35.756Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -458,6 +458,10 @@
     {
       "nombor": "60138514261",
       "panel": "buyer"
+    },
+    {
+      "nombor": "60167549444",
+      "panel": "Kishx"
     }
   ],
   "blacklistNombor": [
