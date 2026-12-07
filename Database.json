@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:48:04.371Z",
+  "updatedAt": "2026-12-07T00:33:27.853Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -450,6 +450,10 @@
     {
       "nombor": "601176093585",
       "panel": "secazimm"
+    },
+    {
+      "nombor": "60173530938",
+      "panel": "ruy"
     }
   ],
   "blacklistNombor": [
