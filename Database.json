@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:39:13.525Z",
+  "updatedAt": "2026-12-08T16:49:43.685Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -494,6 +494,10 @@
     {
       "nombor": "601159216471",
       "panel": "Rauf poke"
+    },
+    {
+      "nombor": "60164029491",
+      "panel": "NICKRESELLER"
     }
   ],
   "blacklistNombor": [
