@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:37:05.922Z",
+  "updatedAt": "2026-12-12T04:44:18.550Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -530,6 +530,10 @@
     {
       "nombor": "601119213438",
       "panel": "aa store"
+    },
+    {
+      "nombor": "60178654488",
+      "panel": "Rezx Uprole sbb join call"
     }
   ],
   "blacklistNombor": [
