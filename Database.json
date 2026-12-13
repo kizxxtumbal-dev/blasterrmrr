@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:45:45.118Z",
+  "updatedAt": "2026-12-13T08:21:21.102Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -550,6 +550,10 @@
     {
       "nombor": "60198448684",
       "panel": "tiq store"
+    },
+    {
+      "nombor": "60177934205",
+      "panel": "nial"
     }
   ],
   "blacklistNombor": [
