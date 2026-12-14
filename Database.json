@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:18:52.057Z",
+  "updatedAt": "2026-12-14T03:09:40.110Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -574,6 +574,10 @@
     {
       "nombor": "601133559892",
       "panel": "ries g2"
+    },
+    {
+      "nombor": "60107772967",
+      "panel": "Dexx store"
     }
   ],
   "blacklistNombor": [
