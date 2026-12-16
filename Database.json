@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:28:26.500Z",
+  "updatedAt": "2026-12-16T02:57:58.886Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -582,6 +582,10 @@
     {
       "nombor": "60107772967",
       "panel": "Dexx store"
+    },
+    {
+      "nombor": "60178355257",
+      "panel": "addy"
     }
   ],
   "blacklistNombor": [
