@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:36:31.134Z",
+  "updatedAt": "2026-12-19T02:06:28.458Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -638,6 +638,10 @@
     {
       "nombor": "601172570558",
       "panel": "mapispoke"
+    },
+    {
+      "nombor": "60108056228",
+      "panel": "luxx store"
     }
   ],
   "blacklistNombor": [
