@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:06:59.292Z",
+  "updatedAt": "2026-12-19T10:14:17.608Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -650,6 +650,10 @@
     {
       "nombor": "60175619535",
       "panel": "Kishx"
+    },
+    {
+      "nombor": "60102796121",
+      "panel": "DexX Store"
     }
   ],
   "blacklistNombor": [
