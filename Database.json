@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:06:28.458Z",
+  "updatedAt": "2026-12-19T10:06:14.294Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -642,6 +642,10 @@
     {
       "nombor": "60108056228",
       "panel": "luxx store"
+    },
+    {
+      "nombor": "60147031556",
+      "panel": "harraz"
     }
   ],
   "blacklistNombor": [
