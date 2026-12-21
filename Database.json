@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:05:20.091Z",
+  "updatedAt": "2026-12-21T17:28:47.945Z",
   "v5": [
     {
       "nombor": "60129429762",
@@ -678,6 +678,10 @@
     {
       "nombor": "601176247212",
       "panel": "babayo"
+    },
+    {
+      "nombor": "601110874881",
+      "panel": "Zvyce"
     }
   ],
   "blacklistNombor": [
